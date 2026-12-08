@@ -41,3 +41,17 @@ Our Goal
 To investigate climate-related health risks responsibly, build useful data science skills, and learn and grow together as a team.
 
 Group 127 – Learning, Building, and Growing Together.
+
+## Project Workflow
+
+The Climate Health Prediction project followed a structured workflow to support the development of a predictive solution.
+
+The major stages included:
+
+1. **Data Inspection:** Reviewing the dataset to understand its structure, variables, and quality.
+2. **Data Preparation:** Organising and preparing the data for further analysis.
+3. **Exploratory Data Analysis (EDA):** Examining patterns, distributions, and relationships within the data.
+4. **Prediction Process:** Using the prepared data to support the project's climate-health prediction objectives.
+5. **Project Documentation:** Recording the workflow and activities carried out during the project.
+
+These stages provided a foundation for understanding the data and progressing towards the project's prediction objectives.
